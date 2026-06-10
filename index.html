@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Landing Page</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    line-height:1.6;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:#111;
+    color:#fff;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#00c3ff;
+}
+
+/* Hero */
+.hero{
+    height:100vh;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:white;
+    color:#764ba2;
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:1rem;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* Sections */
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2.5rem;
+}
+
+/* Features */
+.features-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#f4f4f4;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* About */
+.about{
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    max-width:500px;
+    border-radius:10px;
+}
+
+.about-text{
+    flex:1;
+}
+
+/* Testimonials */
+.testimonials{
+    background:#f9f9f9;
+}
+
+.testimonial-box{
+    max-width:700px;
+    margin:auto;
+    text-align:center;
+}
+
+.testimonial-box p{
+    font-style:italic;
+    margin-bottom:15px;
+}
+
+/* CTA */
+.cta{
+    text-align:center;
+    background:#111;
+    color:white;
+}
+
+/* Footer */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">DevBrand</div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Build Your Digital Presence</h1>
+        <p>Modern websites that help businesses grow online.</p>
+
+        <button class="btn" onclick="showMessage()">
+            Get Started
+        </button>
+
+        <h3 id="message" style="margin-top:20px;"></h3>
+    </div>
+</section>
+
+<!-- Features -->
+<section id="features">
+    <h2 class="section-title">Features</h2>
+
+    <div class="features-grid">
+        <div class="card">
+            <h3>Fast</h3>
+            <p>Optimized performance and lightning-fast loading.</p>
+        </div>
+
+        <div class="card">
+            <h3>Responsive</h3>
+            <p>Works perfectly on mobile, tablet and desktop.</p>
+        </div>
+
+        <div class="card">
+            <h3>Modern Design</h3>
+            <p>Clean and professional UI for better engagement.</p>
+        </div>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2 class="section-title">About Us</h2>
+
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="office">
+
+        <div class="about-text">
+            <h3>We Create Digital Experiences</h3>
+            <p>
+                We help startups and businesses build stunning
+                websites that convert visitors into customers.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials" id="testimonials">
+    <h2 class="section-title">What Clients Say</h2>
+
+    <div class="testimonial-box">
+        <p>
+            "Amazing service! Our website traffic increased by
+            200% after launch."
+        </p>
+        <strong>- Happy Client</strong>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="contact">
+    <h2>Ready to Grow Your Business?</h2>
+    <p>Let's build something amazing together.</p>
+
+    <button class="btn">
+        Contact Us
+    </button>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 DevBrand. All Rights Reserved.</p>
+</footer>
+
+<script>
+function showMessage(){
+    document.getElementById("message").innerHTML =
+    "🚀 Welcome! Let's build something awesome.";
+}
+</script>
+
+</body>
+</html>
